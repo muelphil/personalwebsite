@@ -1,0 +1,19 @@
+---
+layout: default
+---
+
+<main class="post-main">
+    <article class="document">
+        <header class="document-header">
+            <h1 class="document-title">{{ page.title }}</h1>
+            {%- comment -%} Jekyll gives documents without a date the build time {%- endcomment -%}
+            {% if page.date and page.date != site.time %}
+            <p class="document-date">{{ page.date | date: "%B %d, %Y" }}</p>
+            {% endif %}
+        </header>
+
+        <div class="document-content">
+            {{ content }}
+        </div>
+    </article>
+</main>

@@ -1,0 +1,56 @@
+{%- comment -%}
+Simple responsive image using AVIF with srcset
+Usage:
+{% include image.html url="Oskam/photo" description="..." %}
+{% include image.html url="Oskam/photo" description="..." max_width="600px" %}
+{% include image.html url="https://example.com/image.jpg" description="..." %}
+Input is either a base path without extension (e.g., "Oskam/photo") or a full web URL
+{%- endcomment -%}
+
+{%- assign is_external = false -%}
+{%- if include.url contains "http://" or include.url contains "https://" -%}
+    {%- assign is_external = true -%}
+{%- endif -%}
+
+{%- assign extension = include.url | split: "." | last -%}
+{%- assign has_extension = false -%}
+{%- if "avif gif svg" contains extension and is_external == false -%}
+    {%- assign has_extension = true -%}
+{%- endif -%}
+
+<figure class="image{%- if include.wide %} wide{%- endif -%}">
+    {%- if is_external -%}
+    <img
+            src="{{ include.url }}"
+            alt="{{ include.description }}"
+            loading="lazy"
+            decoding="async"
+            {%- if include.max_width %} style="max-width: {{ include.max_width }};"{%- endif -%}
+    >
+    {%- elsif has_extension -%}
+    <img
+            src="{{ include.url | media_file: '' }}"
+            alt="{{ include.description }}"
+            loading="lazy"
+            decoding="async"
+            data-enlargable="{{ include.url | media_file: '' }}"
+            onclick="window.enlarge(event)"
+            {%- if include.max_width %} style="max-width: {{ include.max_width }};"{%- endif -%}
+    >
+    {%- else -%}
+    <img
+            src="{{ include.url | media_url: 640 }}"
+            srcset="{{ include.url | media_srcset: '320,640,960,1280' }}"
+            sizes="{% if include.wide %}(min-width: 1024px) 1200px, {% endif %}(min-width: 768px) 800px, 100vw"
+            alt="{{ include.description }}"
+            loading="lazy"
+            decoding="async"
+            data-enlargable="{{ include.url | media_url: 1280 }}"
+            onclick="window.enlarge(event)"
+            {%- if include.max_width %} style="max-width: {{ include.max_width }};"{%- endif -%}
+    >
+    {%- endif -%}
+    {%- if include.description -%}
+    <figcaption>{{ include.description | markdownify | remove: '<p>' | remove: '</p>' }}</figcaption>
+    {%- endif -%}
+</figure>

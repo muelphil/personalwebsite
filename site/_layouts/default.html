@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{% include layout/head.html %}
+    <script>
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('.site-header');
+            if (window.scrollY > 0) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+    </script>
+</head>
+<body>
+{% include layout/site_header.html %}
+
+{{ content }}
+
+{% include layout/site_footer.html %}
+</body>
+
+{% include layout/scripts.html %}
+
+</html>

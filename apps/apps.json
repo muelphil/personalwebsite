@@ -1,0 +1,19 @@
+{
+  "bpe-explainer": {
+    "repo": "https://github.com/muelphil/bpe-explainer.git",
+    "ref": "master",
+    "build": "build:website",
+    "output": "docs",
+    "aliases": ["bpe-visualization"]
+  },
+  "superposition-explainer": {
+    "repo": "https://github.com/muelphil/superposition-explainer.git",
+    "ref": "master",
+    "build": "build:website",
+    "output": "docs",
+    "mustContain": "a21dabb10b7322a02f1af988488dd880197e0f16"
+  },
+  "perspective-unwarp": {
+    "prebuilt": "perspective-unwarp"
+  }
+}

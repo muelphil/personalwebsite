@@ -1,0 +1,15 @@
+source "https://rubygems.org"
+
+gem "jekyll", "~> 4.4"
+gem "webrick", "~> 1.8" # jekyll serve
+gem "rouge", "~> 3.30" # version 4 highlights code differently than the stylesheet expects
+
+group :jekyll_plugins do
+  gem "jekyll-feed", "~> 0.17"
+end
+
+# Windows has no zoneinfo files, and wdm makes watching files faster
+platforms :windows do
+  gem "tzinfo-data"
+  gem "wdm", "~> 0.1.1"
+end

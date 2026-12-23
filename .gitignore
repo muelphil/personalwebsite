@@ -1,0 +1,12 @@
+# Build output
+/site/_site/
+/cv/build/
+/.cache/
+.jekyll-cache/
+.sass-cache/
+.jekyll-metadata
+/site/vendor/
+/site/.bundle/
+
+# Private details for the CV. Never commit this file.
+/cv/private.yml

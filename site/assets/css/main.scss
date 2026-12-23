@@ -1,0 +1,20 @@
+---
+---
+
+// The order matters: later files override earlier ones.
+@use "base/font";
+@use "base/layout";
+@use "base/main";
+@use "components/project_card";
+@use "components/post_header";
+@use "pages/document";
+@use "pages/about";
+@use "pages/blog";
+@use "pages/post";
+@use "base/syntax";
+@use "components/work_in_progress";
+@use "components/link_preview";
+@use "components/scientific_reference";
+@use "pages/cv";
+@use "components/info_block";
+@use "pages/tools";

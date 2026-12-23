@@ -1,0 +1,37 @@
+# Site identity
+title: Philip Müller
+email: philipmueller.dev@gmail.com
+description: >-
+  Welcome to the personal website of Philip Müller, a dedicated computer scientist passionate
+  about web development and machine learning, committed to imparting knowledge through teaching.
+url: "https://philipmueller.dev"
+baseurl: ""
+github_username: muelphil
+
+# Post URLs contain the date, so the timezone must not depend on the machine that builds the site.
+timezone: UTC
+permalink: /:year/:month/:day/:title.html
+
+# Public folder of the generated images and videos (written by scripts/media.mjs)
+media_path: /assets/content_compressed
+
+plugins:
+  - jekyll-feed
+
+collections:
+  documents:
+    output: true
+    permalink: /documents/:title
+
+sass:
+  style: compressed
+  sourcemap: never
+
+# Markdown behaves as it did under the github-pages gem
+kramdown:
+  input: GFM
+  hard_wrap: false
+  gfm_quirks: paragraph_end
+  math_engine: mathjax
+  syntax_highlighter_opts:
+    default_lang: plaintext

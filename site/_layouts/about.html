@@ -1,0 +1,112 @@
+---
+layout: default
+---
+
+<main class="about-main">
+    <aside class="about-sidebar">
+        <section class="about-profile">
+        <div class="profile-header">
+            <div class="profile-avatar">
+                <img src="{{ site.data.site.profile.avatar | relative_url }}" alt="{{ site.data.site.profile.name }}">
+            </div>
+            <div class="profile-info">
+                <h1>{{ site.data.site.profile.name }}</h1>
+                <p class="profile-role">{{ site.data.about.profile.role }}</p>
+                <p class="profile-location">
+<!--                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">-->
+<!--                        <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>-->
+<!--                    </svg>-->
+                    {{ site.data.about.profile.location }}
+                </p>
+            </div>
+        </div>
+
+        <div class="hero-socials">
+            {% include components/social_icons.html %}
+        </div>
+    </section>
+    </aside>
+
+    <div class="about-content">
+    <!-- Bio Section -->
+    <section class="about-bio">
+        {% for paragraph in site.data.about.bio %}
+        <p>{{ paragraph }}</p>
+        {% endfor %}
+    </section>
+
+    <!-- Experience Section -->
+    <section class="about-experience">
+        <h3 class="section-title separate">{{ site.data.about.experience.title }}</h3>
+        <div class="experience-grid">
+            {% for position in site.data.about.experience.positions %}
+            <div class="timeline-marker-col">
+                <div class="timeline-dot{% if position.active %} active{% endif %}"></div>
+                <div class="timeline-line{% if position.last %} fade{% endif %}"></div>
+            </div>
+            <div class="timeline-content">
+                <span class="timeline-date{% if position.active %} active{% endif %}">{{ position.period }}</span>
+                <h4>{{ position.title }}</h4>
+                <p class="timeline-company">{{ position.company }}</p>
+                {% if position.achievements %}
+                <ul class="timeline-achievements">
+                    {% for achievement in position.achievements %}
+                    <li>{{ achievement }}</li>
+                    {% endfor %}
+                </ul>
+                {% elsif position.description %}
+                <p class="timeline-description">{{ position.description }}</p>
+                {% endif %}
+            </div>
+            {% endfor %}
+        </div>
+    </section>
+
+    <!-- Publications Section -->
+    <section class="about-publications">
+        <h3 class="section-title separate">{{ site.data.about.publications.title }}</h3>
+        <ul class="blog-list separate">
+            {% for publication in site.data.about.publications.items %}
+            {% include components/poster.html
+                conference=publication.venue
+                date=publication.date
+                title=publication.title
+                url=publication.url
+                description=publication.description
+                links=publication.links
+                authors=publication.authors
+                citation=publication.citation
+            %}
+            {% endfor %}
+        </ul>
+    </section>
+
+    <!-- Posters Section -->
+    <section class="about-posters">
+        <h3 class="section-title separate">{{ site.data.about.posters.title }}</h3>
+        <ul class="blog-list separate">
+            {% for poster in site.data.about.posters.items %}
+            {% include components/poster.html 
+                conference=poster.venue
+                date=poster.date
+                title=poster.title
+                url=poster.url
+                description=poster.description
+                links=poster.links
+                authors=poster.authors
+            %}
+            {% endfor %}
+        </ul>
+    </section>
+
+    <!-- Tech & Tools Section -->
+    <section class="about-tech">
+        <h3 class="section-title separate">{{ site.data.about.tech.title }}</h3>
+        <div class="tech-grid">
+            {% for tool in site.data.about.tech.tools %}
+            <span class="tag tag-large">{{ tool }}</span>
+            {% endfor %}
+        </div>
+    </section>
+    </div>
+</main>

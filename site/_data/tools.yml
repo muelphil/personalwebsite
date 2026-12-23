@@ -1,0 +1,66 @@
+# Cards on /tools, in this order.
+#   image: path of the original in media/ without extension (optional)
+#   links: the first one is also where the title and image lead
+
+- title: Byte-Pair Encoding Explainer
+  description: Learn step by step how the algorithm behind most LLM tokenizers trains its vocabulary and splits new text.
+  image: tools/bpe-explainer
+  tags: [Explainer, LLMs]
+  links:
+    - { label: Open, url: /bpe-explainer/ }
+    - { label: Blog post, url: /2026/03/08/tokenization-bpe-tokenizers.html }
+    - { label: Abstract, url: /documents/bpe_explainer_visxai_2026 }
+    - { label: GitHub, url: "https://github.com/muelphil/bpe-explainer" }
+
+- title: Superposition Explainer
+  description: Learn how neural networks store more features than they have dimensions, through guided experiments with a live autoencoder.
+  image: tools/superposition-explainer
+  tags: [Explainer, Interpretability]
+  links:
+    - { label: Open, url: /superposition-explainer/ }
+    - { label: Abstract, url: /documents/superposition_explainer_visxai_2026 }
+    - { label: GitHub, url: "https://github.com/muelphil/superposition-explainer" }
+
+- title: Perspective Unwarper
+  description: Correct perspective distortion in photos. Drag four corners onto a document or picture and download the straightened result.
+  image: tools/perspective-unwarp
+  tags: [Web app, Images]
+  links:
+    - { label: Open, url: /perspective-unwarp/ }
+
+- title: Smartclip
+  description: A launcher that gives quick access to clipboard management, translations, emojis and more.
+  image: Smartclip/title_image
+  tags: [Desktop app, Electron]
+  links:
+    - { label: Website, url: "https://muelphil.github.io/smartclip/" }
+    - { label: Download, url: "https://github.com/muelphil/smartclip/releases" }
+    - { label: Blog post, url: /2024/04/17/Smartclip.html }
+
+- title: Paper Manager++
+  description: Organize, import and summarize scientific papers in Obsidian, where each paper is a regular note.
+  tags: [Obsidian plugin, Research]
+  links:
+    - { label: Documentation, url: "https://muelphil.github.io/obsidian-paper-manager/" }
+    - { label: GitHub, url: "https://github.com/muelphil/obsidian-paper-manager" }
+
+- title: LinkedIn Saved Posts Scraper
+  description: Export your saved LinkedIn posts as Markdown files for Obsidian, with images and optional AI-generated titles, summaries and tags.
+  tags: [Command line, Obsidian]
+  links:
+    - { label: GitHub, url: "https://github.com/muelphil/linkedin-saved-posts-scraper" }
+
+- title: Async Graph Bench
+  description: A framework for asynchronous benchmarks of LLMs and other models, built as graphs of reusable steps with caching.
+  tags: [Python, LLMs]
+  links:
+    - { label: GitHub, url: "https://github.com/Helmholtz-AI-Matter/async-graph-bench" }
+
+- title: Image Illumination
+  description: A Python package that brightens photos taken in very low light, based on weighted guided image filtering.
+  image: Illumination/title_image
+  tags: [Python, Images]
+  links:
+    - { label: PyPI, url: "https://pypi.org/project/illumination-using-wgif/" }
+    - { label: Blog post, url: /2024/04/24/Illumination.html }
+    - { label: GitHub, url: "https://github.com/muelphil/illumination_using_wgif" }

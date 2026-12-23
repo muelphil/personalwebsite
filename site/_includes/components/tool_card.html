@@ -1,0 +1,25 @@
+{%- assign tool = include.tool -%}
+<li class="tool-card">
+    <a class="tool-card-image" href="{{ tool.links[0].url | relative_url }}" tabindex="-1" aria-hidden="true">
+        {% if tool.image %}
+        <img src="{{ tool.image | media_url: 640 }}"
+             srcset="{{ tool.image | media_srcset: '320,640,960' }}"
+             sizes="(min-width: 1081px) 320px, (min-width: 600px) 45vw, 100vw"
+             alt=""
+             loading="lazy"
+             decoding="async">
+        {% else %}
+        <span>{{ tool.title | slice: 0 }}</span>
+        {% endif %}
+    </a>
+    <div class="tool-card-content">
+        <h2 class="tool-card-title"><a href="{{ tool.links[0].url | relative_url }}">{{ tool.title }}</a></h2>
+        <p class="tool-card-description">{{ tool.description }}</p>
+        <div class="tags-list">
+            {% for tag in tool.tags %}<span class="tag">{{ tag }}</span>{% endfor %}
+        </div>
+        <div class="poster-links">
+            {% for link in tool.links %}<a href="{{ link.url | relative_url }}" class="poster-link">{{ link.label }}</a>{% endfor %}
+        </div>
+    </div>
+</li>

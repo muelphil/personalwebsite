@@ -1,0 +1,13 @@
+{
+  "name": "personalwebsite",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.12" },
+  "scripts": {
+    "dev": "cd site && bundle exec jekyll serve --livereload --drafts",
+    "build": "cd site && bundle exec jekyll build",
+    "media": "node scripts/media.mjs",
+    "apps": "node scripts/apps.mjs",
+    "cv": "node scripts/cv.mjs"
+  }
+}

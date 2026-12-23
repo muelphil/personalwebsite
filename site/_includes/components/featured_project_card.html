@@ -1,0 +1,31 @@
+<li class="project {% if include.align_right %}align-right{% endif %}">
+    <div class="project-content">
+        <p class="project-label">Featured Project</p>
+        <h3 class="project-title">
+            <a href="{{ include.url | relative_url }}" rel="noopener noreferrer">{{ include.title }}</a>
+        </h3>
+        <div class="project-description">
+            <p>{{ include.description }}</p>
+        </div>
+        {% if include.tags %}
+        {% include components/tags.html tags=include.tags %}
+<!--        <ul class="project-tech">-->
+<!--            {% for tag in include.tags %}-->
+<!--            <li class="tag">{{ tag }}</li>-->
+<!--            {% endfor %}-->
+<!--        </ul>-->
+        {% endif %}
+    </div>
+    {% if include.image %}
+    <div class="project-image">
+        <a href="{{ include.url | relative_url }}" rel="noopener noreferrer">
+            <img src="{{ include.image | media_url: 640 }}" 
+                 srcset="{{ include.image | media_srcset: '320,640,960,1280' }}"
+                 sizes="(min-width: 1080px) 600px, (min-width: 768px) 400px, 100vw"
+                 alt="{{ include.title }}"
+                 loading="lazy"
+                 decoding="async">
+        </a>
+    </div>
+    {% endif %}
+</li>
