@@ -1,6 +1,13 @@
 # Cards on /tools, in this order.
 #   image: path of the original in media/ without extension (optional)
-#   links: the first one is also where the title and image lead
+#   links: any pages, on this site or elsewhere, with any label. At least one.
+#          The first one is also where the title and image lead.
+#
+# A tool doesn't need a repository or a blog post. This is enough:
+#   - title: My tool
+#     description: What it does.
+#     links:
+#       - { label: Open, url: "https://example.com" }
 
 - title: Byte-Pair Encoding Explainer
   description: Learn step by step how the algorithm behind most LLM tokenizers trains its vocabulary and splits new text.
@@ -27,6 +34,7 @@
   tags: [Web app, Images]
   links:
     - { label: Open, url: /perspective-unwarp/ }
+    - { label: GitHub, url: "https://github.com/muelphil/perspective-unwarp" }
 
 - title: Smartclip
   description: A launcher that gives quick access to clipboard management, translations, emojis and more.
