@@ -459,3 +459,10 @@ The user prompt and the final assistant answer need to have the same or similar 
 </style>
 
 * lava lamp effect in about me
+
+
+---
+
+inspo for redesign
+
+https://www.gamsgo.com/blog/claude-pro-free

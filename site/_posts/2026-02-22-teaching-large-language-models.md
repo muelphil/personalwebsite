@@ -271,7 +271,7 @@ or that provide great interactive visualizations, e.g.,
 for [attention](https://colab.research.google.com/github/tensorflow/tensor2tensor/blob/master/tensor2tensor/notebooks/hello_t2t.ipynb#scrollTo=OJKU36QAfqOC),
 that you can directly show in the classroom.
 
-## Tools I Am Aware of but Have Not Yet Found the Time Looking Into Them
+## Tools and Resources I Am Aware of but Have Not Yet Found the Time Looking Into Them
 
 The following provides a short list of tools that are also attempting to visualize concepts in large language models,
 but where I did not yet have the time to evaluate them regarding their usability in educational settings:
@@ -280,12 +280,25 @@ but where I did not yet have the time to evaluate them regarding their usability
   by [van Aken et al. (2020)](#ref-vanAken2020)
 * [Mixture of Experts (MoE), Visually Explained](https://www.youtube.com/watch?v=0QQlYR1r6pQ) by Jia-Bin Huang found via [LinkedIn](https://www.linkedin.com/posts/zainhas_this-is-probably-the-best-visual-explainer-activity-7427269646610874369-p1Hj)
 * [microgpt](https://karpathy.github.io/2026/02/12/microgpt/) by [Andrej Karpathy](https://karpathy.github.io/) is a 200 lines of pure, dependency-free Python implementation to train and inference GPT. The screenshot of the 200 lines really emphasize how simple and elegant transformers are at their core. This post has inspired several derivative attempts of making it even shorter, i.e. [in 88 loc](https://gist.github.com/LALITH0110/9dc0a19de3de41118448a88f1acb5016) by Lalith Kothuru
+* [Attention? Attention!](lilianweng.github.io/posts/2018-06-24-attention/) by Lilian Weng - Blog Post on Attention with great visualizations, explaining attention in LLMs via analogy to visual attention by humans in images
+* [GitHub - mlabonne/llm-course: Course to get into Large Language Models (LLMs) with roadmaps and Colab notebooks.](https://github.com/mlabonne/llm-course) by Maxime Labonne -- Great stuctured online course on LLMs with interactive notebooks and a lot of cross references to other great resources for each section 
+* [Quantization from the ground up | Sam Rose](https://ngrok.com/blog/quantization) provides an amazing visual introduction to the concept of quantization
+* [MICROGPT LAB -- interactive playground showing a tiny GPT-style model processes input step by step, from tokenization to prediction](https://ko-microgpt.vercel.app/)
+
+{% comment %}
+# New Entries TODO
+* [Vision Transformers](https://www.vizuaranewsletter.com/p/vision-transformers) visual blog post about vision transformers
+* [GitHub - HandsOnLLM/Hands-On-Large-Language-Models: Official code repo for the O'Reilly Book - "Hands-On Large Language Models"](https://github.com/HandsOnLLM/Hands-On-Large-Language-Models) : This repository contains the complete code examples from the book Hands-On Large Language Models.
+
+I am really torn about www.hackme.ai right now -- looks amazing, concept is amazing, but its AI slop with little educational benefit and many bugs...
+
+{% endcomment %}
 
 {% comment %}
 # A Reading list
 * https://www.alignmentforum.org/posts/NfFST5Mio7BCAQHPA/an-extremely-opinionated-annotated-list-of-my-favourite
-- https://bbycroft.net/llm (generally has nice visualizations, see https://samwho.dev/)
 * https://jalammar.github.io/explaining-transformers/
+* 
 {% endcomment %}
 
 ## References

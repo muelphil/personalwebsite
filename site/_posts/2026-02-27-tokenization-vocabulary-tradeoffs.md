@@ -146,7 +146,7 @@ projection matrices (which convert between token IDs and embedding vectors) beco
 
 **Rare words.** Including every word from a training corpus means including many that appear only a handful of times.
 The model sees too few examples of these tokens to learn meaningful representations for them. Their embeddings remain
-undertrained and noisy, contributing little to the model's capabilities.
+undertrained and noisy, contributing little to the model's capabilities, or even resulting in hallucinations, gibberish. For a deep dive on that, read upon the [SolidGoldMagikarp token](https://www.lesswrong.com/posts/aPeJE8bSo6rAFoLqg/solidgoldmagikarp-plus-prompt-generation).
 
 **Out-of-vocabulary words.** Any word not seen during training has no token. Be it a simple typo or a woman descending
 from the sky trying to type `supercalifragilisticexpialidocious` -- tokenization simply breaks for inputs the model was
