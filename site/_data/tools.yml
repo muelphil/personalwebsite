@@ -52,6 +52,15 @@
     - { label: Documentation, url: "https://muelphil.github.io/obsidian-paper-manager/" }
     - { label: GitHub, url: "https://github.com/muelphil/obsidian-paper-manager" }
 
+- title: Slides++
+  description: Write presentations in Markdown in Obsidian and see them next to your note, with themes, citations, diagrams, and export to HTML and PDF.
+  image: tools/slides-plus
+  tags: [Obsidian plugin, Presentations]
+  links:
+    - { label: Documentation, url: "https://muelphil.github.io/obsidian-slides-plus/" }
+    - { label: Example deck, url: "https://muelphil.github.io/obsidian-slides-plus/tour/" }
+    - { label: GitHub, url: "https://github.com/muelphil/obsidian-slides-plus" }
+
 - title: LinkedIn Saved Posts Scraper
   description: Export your saved LinkedIn posts as Markdown files for Obsidian, with images and optional AI-generated titles, summaries and tags.
   tags: [Command line, Obsidian]
